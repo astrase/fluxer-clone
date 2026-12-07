@@ -1,0 +1,4 @@
+node_modules/
+clone-state.json
+.env
+*.log
